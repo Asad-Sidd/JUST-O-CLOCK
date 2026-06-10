@@ -20,7 +20,7 @@ body{
 
 /* The yellow box*/
 .container{
-    width: 1500px;
+    width: 1200px;
     height: 100%;
     position: absolute;
     margin-top: 50px;
@@ -35,8 +35,8 @@ body{
 
 /* The Orange circle*/
 .clock{
-    width: 650px;
-    height: 650px;
+    width: 600px;
+    height: 600px;
     border-radius: 50%;
     background: linear-gradient(220deg, #ff8928, #ff414e);
     box-shadow: 30px 50px 90px #ff8928;
