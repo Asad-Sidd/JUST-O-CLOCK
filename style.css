@@ -52,7 +52,8 @@ body{
 
 /* The Orange circle*/
 .clock{
-    width: 600px;
+    width: 54.55%;
+    /*width: 600px;*/
     height: 600px;
     border-radius: 50%;
     background: linear-gradient(220deg, #ff8928, #ff414e);
