@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, Times, serif;
+    box-sizing: border-box;
+}
+body{
+    background: #c0ac3c;
+    color: #ffffff;
+}
+
+/* The dull Yellow background*/
+.hero{
+    width: 100%;
+    min-height: 94vh;
+    background: #c0ac3c;
+    color: #fff;
+    position: relative;
+}
+
+/* The yellow box*/
+.container{
+    width: 1500px;
+    height: 100%;
+    position: absolute;
+    margin-top: 50px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-top-right-radius: 50px;
+    border-top-left-radius: 50px;
+    background: #ffde22;
+    box-shadow: 30px 30px 90px #ffde22;
+}
+
+/* The Orange circle*/
+.clock{
+    width: 650px;
+    height: 650px;
+    border-radius: 50%;
+    background: linear-gradient(220deg, #ff8928, #ff414e);
+    box-shadow: 30px 50px 90px #ff8928;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/*Style for clock digits*/
+.clock span{
+    color: #d4d4dc;
+    font-size: 180px;
+    text-shadow: 40px 40px 100px black;
+    font-weight: 700;
+    position: relative;
+    padding: 20px;
+}
+
+/*Cumulative style for the text Hours minutes and seconds*/
+.clock span::after{
+    writing-mode:vertical-lr;
+    color:#393f4d;
+    font-size: 30px;
+    position: absolute;
+    bottom: 80px;
+    left: 250px;
+    transform: translateX(-50%);
+}
+#hrs::after{
+    content: 'hours';
+}
+#min::after{
+    content: 'minutes';
+}
+#sec::after{
+    content: 'seconds';
+}
+.textclock h2{
+    color: #393f4d;
+    font-size: 100px;
+    font-weight: 800;
+    writing-mode: vertical-lr;
+}
+.name h3{
+    color: #393f4d;
+    font-size: 25px;
+    font-weight: 100;
+    writing-mode:horizontal-tb;
+    position: absolute;
+    bottom: 0%;
+    right: 0%;
+}
